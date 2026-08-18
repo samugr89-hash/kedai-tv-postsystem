@@ -8,3 +8,5 @@ perlegkapan
 -python 
 -nicegui
 -excel
+-pywin32
+-reportlab
