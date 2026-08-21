@@ -21,7 +21,7 @@ y = height - 50
 #==========================================
 
 c.setFont("Helvetica-Bold", 16)
-c.drawCentredString(width/2, y, "POWERTECH ELECTRONICS SERVIS CENTER")
+c.drawCentredString(width/2, y, "POWERTECH ELECTRONICS SERVICE CENTER")
 
 c.setFont("Helvetica-Bold", 12)
 c.drawRightString(width-50, y, "S00001")#nombor resit
@@ -68,7 +68,8 @@ c.drawString(50, y, "M/S:"+"I BIN MOHD"+"   ("+"018-7632174"+")")
 y-= 20
 x=50
 table_width = width - 250
-row_height = 20
+row_height = 20   #tinggi row jadual 1
+
 
 c.rect(x,y-row_height, table_width, row_height, fill=0)  # Header row
 c.setFont("Helvetica-Bold", 8)
@@ -77,11 +78,23 @@ c.drawString(x + 10,y - row_height + 8, "DESCRIPTION")
 c.rect(x,y-row_height, table_width+150, row_height,fill=0) 
 c.drawString(x+ table_width+10,y - row_height + 8, "RM" )
 
+y-= row_height
+row_height += 80
 
-c.rect(x,y-row_height, table_width,  row_height-80,fill=0)
-c.drawString(x + 10,y -20- row_height + 8, "samsung galaxy s20" )
+c.rect(x,y-row_height, table_width,  row_height,fill=0)
+c.drawString(x + 10,y -20+ 8, "samsung galaxy s20" )
 
-c.rect(x,y-row_height, table_width+150, row_height-80,fill=0) 
+
+c.rect(x,y-row_height, table_width+150, row_height,fill=0) 
+
+
+
+
+y-= row_height
+
+c.setFont("Helvetica-Bold", 6)
+c.drawString(x+ 10, y -20 + 8, "NOTE : barang yang di perbaiki jika tidak di tuntut dalam masa 30hari atau 1 bulan tidak boleh di tentut kembali" )
+
 
 
 c.save()
